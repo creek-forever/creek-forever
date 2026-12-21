@@ -12,9 +12,21 @@
 <div align="center">
 
 <details>
-  <summary>sumthing</summary>
+  <summary>INFO</summary>
 
-  WHAT I SHOULD PUT HERE AAGAAAAAAGAHAAAAAAHAAAAAAHHHHH!!!!!!!!!!
+  ── .✦  INT :: c+h freely , w2i , dni unless n name <br>
+       ✦ also I'm a bit shy... so if we became friends, I would be afraid to approach you on other occasions when we might meet <br>
+       ✦  sometimes I will be quiet, that's means (most of the time) that I'm talking on party chat! <br>
+       ✦  I really like c+h...(woah I didn't noticed dum dum)
+<br><br>
+  ── .✦  SP :: TOP FIVE BEST CHARACTERS OF SP (são paulo) DON'T ASK ME WHY I'M PUTTING THIS HERE <br>
+       ✦ 1. tweek | kin (⁠ㆁ⁠ω⁠ㆁ⁠) <br>
+       ✦ 2. jimbo | kin (⁠ ⁠ꈍ⁠ᴗ⁠ꈍ⁠) <br>
+       ✦ 3. ike   | <br>
+       ✦ 4. craig | <br>
+       ✦ 5. cartman | 
+
+
 
 </details>
 
