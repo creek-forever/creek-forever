@@ -19,13 +19,12 @@
        ✦  sometimes I will be quiet, that means (most of the time) that I'm talking on party chat! <br>
        ✦  I really like c+h...(woah I didn't noticed dum dum)
 <br><br>
-  ── .✦  SP :: TOP FIVE BEST CHARACTERS OF SP (são paulo) DON'T ASK ME WHY I'M PUTTING THIS HERE <br>
-       ✦ 1. tweek | kin (⁠ㆁ⁠ω⁠ㆁ⁠) <br>
-       ✦ 2. jimbo | kin (⁠ ⁠ꈍ⁠ᴗ⁠ꈍ⁠) <br>
-       ✦ 3. ike   | <br>
-       ✦ 4. craig | <br>
-       ✦ 5. cartman | 
-
+  ── .✦  SP :: KINS <br>
+       ✦ . tweek | kin (⁠ㆁ⁠ω⁠ㆁ⁠) <br>
+       ✦ . jimbo | kin ( ꈍ⁠ᴗ⁠ꈍ⁠) <br>
+<br><br>       
+  ── .✦  FANDOMS :: 🆗 <br>  
+       ✦ wait wip
 
 
 </details>
