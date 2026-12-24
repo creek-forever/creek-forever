@@ -29,11 +29,13 @@
        ✦ Max Design Pro <br>
        ✦ Dandy's World <br>
        ✦ STOMACH BOOK <br>
-      (these r my main fandoms but I'll put more here ↓)
+       ✦ Any Snoogle/Snap Shot Studios game(Crossovers, A Broken Dream, I Didn't Study ETC...) <br>
+      (these r my main fandoms but I'll put more here ↓) <br>
        . Regretevador <br>
        . Dick Figures <br>
        . Fact Attack Adventures <br>
        . Needy Girl Overdose <br>
+       . Egg's Kevin House <br>
 
 </details>
 
