@@ -44,13 +44,20 @@
 <details>
   <summary>EXTRA</summary>
   ── .✦ SOCIALS :: if you wanna stalk me or sum?? 🤔 <br>
-      ✦ Twitter . https://x.com/jabertbigestfan
-      ✦ Tiktok . tiktok.com/@certifieddummyexejalbert
-      ✦ Discord username . brickbattlerlovebombs
-      ✦ Pronouns Page . https://en.pronouns.page/@jalbertforever
-      ✦ Strawpage . https://jalbertinmyheart.straw.page
-      ✦ Pinterest . https://pin.it/4CAJrXzNg
- 
+      ✦ Twitter . https://x.com/jabertbigestfan <br> 
+      ✦ Tiktok . tiktok.com/@certifieddummyexejalbert <br> 
+      ✦ Discord username . brickbattlerlovebombs <br>
+      ✦ Pronouns Page . https://en.pronouns.page/@jalbertforever <br>
+      ✦ Strawpage . https://jalbertinmyheart.straw.page <br>
+      ✦ Pinterest . https://pin.it/4CAJrXzNg <br>
+ <br><br>
+  ── .✦ MORE ACCOUNTS :: gulp <br>
+      ✦ Main → @jalbert-forever <br>
+      ✦ Spam follow → @maximus-maxxing <br>
+      . @blonde-character <br> 
+      . @fanN1-da-pum <br> 
+      . @brickbattlernation <br>
+
 </details>
   
   <p align="center">
