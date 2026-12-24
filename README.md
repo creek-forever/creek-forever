@@ -44,9 +44,14 @@
 <details>
   <summary>EXTRA</summary>
   ── .✦ SOCIALS :: if you wanna stalk me or sum?? 🤔 <br>
-  wip
-  
-  </details>
+      ✦ Twitter . https://x.com/jabertbigestfan
+      ✦ Tiktok . tiktok.com/@certifieddummyexejalbert
+      ✦ Discord username . brickbattlerlovebombs
+      ✦ Pronouns Page . https://en.pronouns.page/@jalbertforever
+      ✦ Strawpage . https://jalbertinmyheart.straw.page
+
+ 
+</details>
   
   <p align="center">
   <img src="creeklover.png" width="49%">
