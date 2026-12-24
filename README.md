@@ -24,8 +24,16 @@
        ✦ . jimbo | kin ( ꈍ⁠ᴗ⁠ꈍ⁠) <br>
 <br><br>       
   ── .✦  FANDOMS :: 🆗 <br>  
-       ✦ wait wip
-
+       ✦ South Park...(this account is based on SP I have more accounts based on other fandoms, if you wanna follow all I would be happy👀) <br>
+       ✦ Flamingo & friends <br>
+       ✦ Max Design Pro <br>
+       ✦ Dandy's World <br>
+       ✦ STOMACH BOOK <br>
+      (these r my main fandoms but I'll put more here ↓)
+       . Regretevador <br>
+       . Dick Figures <br>
+       . Fact Attack Adventures <br>
+       . Needy Girl Overdose <br>
 
 </details>
 
