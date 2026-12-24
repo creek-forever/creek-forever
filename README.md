@@ -39,7 +39,16 @@
 
 </details>
 
-<p align="center">
+<div align="center">
+
+<details>
+  <summary>EXTRA</summary>
+  ── .✦ SOCIALS :: if you wanna stalk me or sum?? 🤔 <br>
+  wip
+  
+  </details>
+  
+  <p align="center">
   <img src="creeklover.png" width="49%">
   <img src="creekbiggestfan.png" width="49%">
 </p>
