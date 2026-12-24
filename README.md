@@ -49,7 +49,7 @@
       ✦ Discord username . brickbattlerlovebombs
       ✦ Pronouns Page . https://en.pronouns.page/@jalbertforever
       ✦ Strawpage . https://jalbertinmyheart.straw.page
-
+      ✦ Pinterest . https://pin.it/4CAJrXzNg
  
 </details>
   
